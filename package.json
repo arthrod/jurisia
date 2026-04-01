@@ -22,7 +22,7 @@
     "@tinymce/tinymce-react": "^6.0.0",
     "autoprefixer": "^10.4.16",
     "axios": "^1.6.2",
-    "ckeditor5": "^44.3.0",
+    "ckeditor5": "^47.6.0",
     "docx": "^9.3.0",
     "file-saver": "^2.0.5",
     "framer-motion": "^12.5.0",
